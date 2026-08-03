@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #004B49;
+}
+
+#productos, #carrito {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.producto {
+  border: 1px solid #004B49;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  background: #e0ffe0;
+  width: 150px;
+}
+
+button {
+  background: #004B49;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #007f7f;
+}
